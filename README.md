@@ -3,10 +3,7 @@ Comparing deep generative and statistical autoregressive models in glucose time 
 
 ## Pipelines
 
-Both generators share the same data loading, cleaning, and evaluation steps, so they are compared on the same patients and metrics.
-
-- **Data cleaning:** snap readings to a 5-minute grid, clip to the sensor range (40–400 mg/dL), remove jumps over 40 mg/dL in 5 minutes, fill gaps of 10 minutes or less, split at longer gaps, log-scale and standardize with training-set statistics, and split train/test by patient.
-- **Evaluate vs real:** compare synthetic traces with held-out real patients on the distribution of 15-minute slopes, time in range, rapid-change detector performance (sensitivity, false alarms per day, delay), and a privacy distance check.
+Current proposed pipelines for each model. Similar data loading/prep could be used on both. Once outputs are received we can evaluate both for strengths, weaknesses, similarities, and differences.
 
 ### GRU generator
 
