@@ -8,7 +8,8 @@ Current proposed pipelines for each model. Similar data loading/prep could be us
 ### GRU generator
 
 This is the proposed pipeline for the GRU. 
-![GRU pipeline: load CGM data, data cleaning, train GRU, generate traces, evaluate vs real](images/gru_pipeline.svg)
+
+<p style="text-align:center;"> ![GRU pipeline: load CGM data, data cleaning, train GRU, generate traces, evaluate vs real](images/gru_pipeline.svg) </p>
 
 ### AR(p) baseline
 
