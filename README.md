@@ -9,9 +9,7 @@ Current proposed pipelines for each model. Similar data loading/prep could be us
 
 This is the proposed pipeline for the GRU. 
 
-<p style="text-align:center;"> ![GRU pipeline: load CGM data, data cleaning, train GRU, generate traces, evaluate vs real](images/gru_pipeline.svg) </p>
-
-### AR(p) baseline
+![GRU pipeline: load CGM data, data cleaning, train GRU, generate traces, evaluate vs real](images/gru_pipeline.svg)
 
 This is our possible linear autoregressive model pipeline.
 
