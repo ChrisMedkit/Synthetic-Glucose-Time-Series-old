@@ -5,6 +5,6 @@ Comparing deep generative and statistical autoregressive models in glucose time 
 
 Current proposed pipelines for each model. Similar data loading/prep could be used on both models. Once outputs are received we can evaluate for strengths, weaknesses, similarities, and differences.
 
-| GRU generator | Linear autoregressive model (AR(p)) |
+| GRU generator | Linear autoregressive model |
 |:---:|:---:|
 | ![GRU pipeline: load CGM data, data cleaning, train GRU, generate traces, evaluate vs real](images/gru_pipeline.svg) | ![AR(p) pipeline: load CGM data, data cleaning, fit AR(p) per person, generate traces, evaluate vs real](images/ar_pipeline.svg) |
